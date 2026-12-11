@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I’m a a product-minded software engineer with 8+ years of experience.
+I’m a product-minded software engineer with 8+ years of experience.
 
 I take messy, manual operational workflows and turn them into software products people can use to make their work faster, easier, and more reliable.
 
